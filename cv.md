@@ -73,7 +73,7 @@ Helmholtz Association | Host | 15 k€ | 3 months
 
 **2022**  
 Generating Hydrogen Storage Materials from New Zealand Resources  
-BMBF (Germany) | Coordinator | 400 k€ | 3 years
+BMBF (Germany) | Coordinator | 400 k€ | 3.5 years
 
 **2021**  
 Establishing a German-New Zealand Research Centre for Green Hydrogen  
