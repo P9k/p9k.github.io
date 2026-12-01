@@ -19,8 +19,8 @@ output: "."
 
 site:
   url: "https://pauljerabek.de"          # used for sitemap.xml and feed.xml
-  title: "Paul Jerabek"
-  home_title: "Paul Jerabek - Personal Website"   # browser-tab title of the homepage only
+  title: "Dr. Paul Jerabek"
+  home_title: "Dr. Paul Jerabek - Personal Website"   # browser-tab title of the homepage only
   description: "Multiscale simulation of metal hydrides for hydrogen storage."
   lang: "en"
   footer_location: "Geesthacht, Germany"
