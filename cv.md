@@ -391,6 +391,7 @@ Workshop Lecture
 
 ## Peer-reviewed journal articles
 
+71. A. J. E. Rowberg, A. Santhosh, K. Sellschopp, S. Kang, **P. Jerabek**, T. Klassen, C. Pistidda, T. W. Heo, B. C. Wood, Overcoming Barriers for Ilmenite Reduction to TiFe through Defect Engineering, *J. Am. Chem. Soc.* **2026**.
 70. E. Pericoli, V. Ferretti, E. Alvares, **P. Jerabek**, C. Pistidda, L. Pasquini, Ni–Cr Substitution in TiFe: An Integrated Experimental–Modeling Study of Phase Stability and Hydride Thermodynamics, *Adv. Energy Sustain. Res.* **2026**, *7*, e70243.
 69. J.-E. Ahrens, **P. Jerabek**, L. Vondung, Relativistic effects are crucial for uranium-phosphorus bonding: a DFT study of cyclopentadienyluranium-phosphine complexes, *Mol. Phys.* **2026**, e2611400.
 68. A. J. E. Rowberg, S. Kang, K. Sellschopp, **P. Jerabek**, T. W. Heo, B. C. Wood, Role of Elemental Substitution on Hydrogen Incorporation in Characteristic Ti/Fe-Based Oxides, *ACS Appl. Energy Mater.* **2026**, *9*, 1242–1253.

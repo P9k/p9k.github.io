@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Dr. Paul Jerabek</title><link>https://pauljerabek.de</link>
-<description>Multiscale simulation of metal hydrides for hydrogen storage.</description><item><title>Ni–Cr Substitution in TiFe: An Integrated Experimental–Modeling Study of Phase Stability and Hydride Thermodynamics</title><link>https://doi.org/10.1002/aesr.70243</link>
+<description>Multiscale simulation of metal hydrides for hydrogen storage.</description><item><title>Overcoming Barriers for Ilmenite Reduction to TiFe through Defect Engineering</title><link>https://doi.org/10.1021/jacs.6c12607</link>
+<guid isPermaLink="false">Rowberg2026f</guid><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+<description>A. J. E. Rowberg, A. Santhosh, K. Sellschopp, S. Kang, P. Jerabek, T. Klassen, C. Pistidda, T. W. Heo, B. C. Wood. J. Am. Chem. Soc.</description></item><item><title>Ni–Cr Substitution in TiFe: An Integrated Experimental–Modeling Study of Phase Stability and Hydride Thermodynamics</title><link>https://doi.org/10.1002/aesr.70243</link>
 <guid isPermaLink="false">Pericoli2026e</guid><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
 <description>E. Pericoli, V. Ferretti, E. Alvares, P. Jerabek, C. Pistidda, L. Pasquini. Adv. Energy Sustain. Res.</description></item><item><title>Relativistic effects are crucial for uranium-phosphorus bonding: a DFT study of cyclopentadienyluranium-phosphine complexes</title><link>https://doi.org/10.1080/00268976.2025.2611400</link>
 <guid isPermaLink="false">Ahrens2026a</guid><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
@@ -38,6 +40,4 @@
 <guid isPermaLink="false">Santhosh2023b</guid><pubDate>Thu, 01 Jan 2023 00:00:00 +0000</pubDate>
 <description>A. Santhosh, S. Kang, N. Keilbart, B. C. Wood, T. Klassen, P. Jerabek, M. Dornheim. J. Mater. Chem. A</description></item><item><title>Experimental and Computational Studies on the Formation of Mixed Amide-Hydride Solid Solutions for CsNH2-CsH System</title><link>https://doi.org/10.1016/j.rineng.2023.100895</link>
 <guid isPermaLink="false">Le2023a</guid><pubDate>Thu, 01 Jan 2023 00:00:00 +0000</pubDate>
-<description>T.-T. Le, A. Santhosh, S. Bordignon, M. R. Chierotti, P. Jerabek, T. Klassen, C. Pistidda. Results in Engineering</description></item><item><title>Magnesium- and intermetallic alloys-based hydrides for energy storage: modelling, synthesis and properties</title><link>https://doi.org/10.1088/2516-1083/ac7190</link>
-<guid isPermaLink="false">Pasquini2022c</guid><pubDate>Thu, 01 Jan 2022 00:00:00 +0000</pubDate>
-<description>L. Pasquini, K. Sakaki, E. Akiba, P. Jerabek et al.. Prog. Energy</description></item></channel></rss>
+<description>T.-T. Le, A. Santhosh, S. Bordignon, M. R. Chierotti, P. Jerabek, T. Klassen, C. Pistidda. Results in Engineering</description></item></channel></rss>
